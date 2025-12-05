@@ -1,0 +1,116 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+.selection-wrapper {
+    margin-bottom: 25px;
+}
+
+label {
+    font-size: 16px;
+    color: #555;
+    margin-right: 10px;
+    display: block;
+    margin-bottom: 8px;
+}
+
+#categorySelect {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: #fff;
+    cursor: pointer;
+    transition: border-color 0.2s;
+}
+
+#categorySelect:hover {
+    border-color: #999;
+}
+
+#generateBtn {
+    background-color: #007bff;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+    display: block;
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+#generateBtn:hover {
+    background-color: #0056b3;
+}
+
+#generateBtn:active {
+    transform: scale(0.98);
+}
+
+.results-container {
+    text-align: left;
+}
+
+h2 {
+    font-size: 22px;
+    color: #333;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+#resultsList {
+    list-style-type: decimal;
+    padding-left: 20px;
+    margin: 0;
+}
+
+#resultsList li {
+    font-size: 16px;
+    color: #444;
+    padding: 8px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+#resultsList li:last-child {
+    border-bottom: none;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}
